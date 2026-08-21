@@ -1,3 +1,18 @@
+## CS 340
+### Module Eight Journal Reflection
+
+### How do you write programs that are maintainable, readable, and adaptable?
+
+I ensure programs are maintainable by using modular design. Creating a dedicated CRUD Python module in Project One completely separated the database operations from the frontend dashboard in Project Two. This approach makes the code highly adaptable because if the MongoDB database structure changes, only the CRUD module needs updating. In the future, I can reuse this same module in any Python application that requires similar database access.
+
+### How do you approach a problem as a computer scientist?
+
+I approach problems by first understanding the client's core needs and designing an architecture to support them. For Grazioso Salvare, the priority was filtering and interacting with animal rescue data seamlessly. Unlike previous assignments that focused on isolated tasks, this project required a full-stack approach connecting a NoSQL backend directly to a frontend visualization tool. In the future, I will continue establishing clear data requirements before building the user interface to meet client requests.
+
+### What do computer scientists do, and why does it matter?
+
+Computer scientists solve complex problems by designing systems that make processes faster and more efficient. For a company like Grazioso Salvare, having an interactive dashboard transforms raw, unorganized data into a highly visual and actionable tool. Instead of manually parsing through database records, staff can instantly filter and identify the right rescue dogs, allowing them to do their work much more efficiently.
+
 ## CS 330
 ### Computational Graphics and Visualization Reflection
 
