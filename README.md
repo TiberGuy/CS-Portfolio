@@ -1,3 +1,30 @@
+## CS 360
+### Module Eight Journal Reflection
+
+### App Requirements and Goals
+
+For this course, I developed an inventory management app using Android Studio. The goal was to create an app that allows users to keep track of inventory by adding, updating, and deleting items. The app also needed a login system, a database to store information, and optional SMS notifications when inventory levels became low. These features were intended to make managing inventory easier and more organized.
+
+### UI Design and Features
+
+I designed the interface to be simple and easy to navigate. The app includes screens for logging in, creating an account, and managing inventory. I tried to keep the layout organized so users could find what they needed without having to navigate through unnecessary screens. I also made sure the inventory information was easy to read and the controls were straightforward to use.
+
+### Development Approach
+
+I approached development by working on one feature at a time and testing it before moving on to the next. This helped me identify problems without having to troubleshoot the entire app at once. I also used the UI designs from Project Two as a starting point, which made it easier to stay organized during development. I plan to continue using this approach in future programming projects.
+
+### Testing
+
+I tested the app using both the Android Studio emulator and my phone. I checked that users could create accounts, log in, and manage inventory items. I also tested the SMS notifications to make sure they worked when permission was granted. Testing helped me find issues that weren't always obvious while writing the code, and it showed me why it's important to check each feature rather than assuming it works.
+
+### Challenges and Solutions
+
+One of the challenges I ran into was getting the SMS notifications to work correctly. I had to make sure the app requested the necessary permissions and could send notifications when inventory was low. After making adjustments and testing the feature on my phone, I was able to get it working. This experience helped me become more comfortable troubleshooting problems and figuring out what needed to be changed.
+
+### Areas of Success
+
+I think I was particularly successful in getting the different parts of the app to work together. The login system, database, inventory management features, and SMS notifications all needed to function as part of the same application. Getting everything working took some troubleshooting, but I was able to complete a functional app based on the designs I created earlier in the course. This project gave me more experience with Android Studio and helped me better understand the process of developing a mobile app from start to finish.
+
 ## CS 340
 ### Module Eight Journal Reflection
 
