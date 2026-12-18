@@ -1,3 +1,26 @@
+## CS 300
+### Module Eight Journal Reflection
+
+### Project Requirements and Goals
+
+For these projects, I was tasked with developing a program that would allow an academic advisor to view Computer Science courses and their prerequisites. The program needed to load course information from a file, display courses in alphanumeric order, and allow the user to search for individual courses.
+
+### Development Approach
+
+I approached this problem by comparing vectors, hash tables, and binary search trees to determine which data structure would best suit the program. I ultimately chose a binary search tree because it allowed me to print the courses in order without needing a separate sorting algorithm.
+
+### Challenges and Solutions
+
+One challenge was validating prerequisites for courses that had not yet been loaded. I addressed this by loading all courses before validating their prerequisites.
+
+### Software Design and Development
+
+These projects have taught me to consider the efficiency of a program before beginning development, particularly when choosing a data structure. I now have a better understanding of how different data structures affect runtime and memory usage.
+
+### Maintainability, Readability, and Adaptability
+
+I have become more comfortable separating different tasks into their own functions. This makes my code easier to read, troubleshoot, maintain, and modify without having to rewrite unrelated portions of the program.
+
 ## CS 360
 ### Module Eight Journal Reflection
 
